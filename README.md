@@ -249,4 +249,4 @@ eventproof/
 
 Developed as an academic capstone and institutional demonstration project for **Bicol University Polangui**.
 
-**Happy Testing & Presenting!** 🚀
+**TESDADADDIES** 🤘
